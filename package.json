@@ -1,0 +1,16 @@
+{
+"name": "hadirqr-absensi",
+"version": "1.0.0",
+"description": "Sistem Absensi Siswa Berbasis QR Code",
+"main": "index.php",
+"scripts": {
+"build-css": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+"watch-css": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch"
+},
+"keywords": [],
+"author": "",
+"license": "ISC",
+"dependencies": {
+"tailwindcss": "^3.4.1"
+}
+}
